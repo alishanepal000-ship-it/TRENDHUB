@@ -1,0 +1,80 @@
+/* General page styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff0f5;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Container */
+div {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Headings */
+h1 {
+  color: #d63384;
+  text-align: center;
+}
+
+h2, h3 {
+  color: #b72a6b;
+  margin-top: 40px;
+}
+
+/* Form elements */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+input, textarea {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button {
+  padding: 12px;
+  background-color: #d63384;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #b72a6b;
+}
+
+/* Comment list */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  background-color: #ffe0ec;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
