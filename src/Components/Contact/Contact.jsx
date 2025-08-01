@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import './Contact.css'; // Assuming you have a CSS file for styling
+import './contact.css'; // Assuming you have a CSS file for styling
  const Contact = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [loginForm, setLoginForm] = useState({ username: '', password: '' });
